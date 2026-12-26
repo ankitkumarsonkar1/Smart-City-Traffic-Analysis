@@ -1,0 +1,11 @@
+road_id,road_name,area,road_type,lanes,speed_limit_kmph,junction,road_condition
+R001,Main_Road,Area_A,Market,2,60,Yes,Poor
+R002,Ring_Road,Area_E,Highway,2,80,No,Poor
+R003,Market_Road,Area_F,Residential,2,40,No,Good
+R004,Highway,Area_A,Residential,3,50,Yes,Average
+R005,Junction_Road,Area_B,Market,3,60,No,Poor
+R006,Main_Road,Area_B,Highway,2,60,No,Poor
+R007,Ring_Road,Area_B,Highway,2,40,No,Average
+R008,Market_Road,Area_B,Residential,6,50,No,Average
+R009,Highway,Area_F,Highway,3,80,Yes,Good
+R010,Junction_Road,Area_B,Highway,2,60,Yes,Average

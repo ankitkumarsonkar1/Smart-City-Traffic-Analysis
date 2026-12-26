@@ -1,0 +1,2 @@
+prediction_time,vehicle_count,average_speed_kmph,heavy_vehicle_pct,hour,lanes,speed_limit_kmph,rainfall_mm,visibility_km,accident_count,predicted_congestion_level,prediction_confidence
+2026-12-20 15:31:57,207.0,38.0,12.0,11.5,2.0,60.0,1.0,7.0,0.0,Medium,100.0

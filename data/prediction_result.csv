@@ -1,0 +1,2 @@
+road_id,vehicle_count,average_speed_kmph,heavy_vehicle_pct,hour,road_name,area_x,road_type,lanes,speed_limit_kmph,junction,road_condition,area_y,temperature_c,rainfall_mm,humidity_pct,visibility_km,weather_condition,date,accident_count,risk_score,risk_level,predicted_congestion_level,prediction_confidence
+R010,500,38.0,22.0,18,Junction_Road,Area_B,Highway,2,60,Yes,Average,Area_E,28.9,0.4,99.7,3.0,Clear,2025-01-01,0,29.6,Low,High,61.0
